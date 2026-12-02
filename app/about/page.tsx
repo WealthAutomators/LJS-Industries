@@ -31,7 +31,7 @@ export default function AboutPage() {
               electronics, we curate products that earn their place through function and durability.
             </p>
             <p className="mt-4">
-              Based in {company.address.city}, {company.address.state}, we focus on industrial-modern
+              We focus on industrial-modern
               essentials for home, work, and projects — selected for quality, clear value, and a
               shopping experience that stays straightforward from browse to delivery.
             </p>

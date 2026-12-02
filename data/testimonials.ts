@@ -48,7 +48,7 @@ export const testimonials: Testimonial[] = [
     name: "Chris W.",
     rating: 5,
     text: "We reach for the Acrylic Makeup Organizer in my evening routine almost daily. Sturdy, easy to use, and wipe-clean surfaces turned out to be genuinely useful.",
-    location: "New Waverly, TX",
+    location: "Denver, CO",
   },
   {
     id: "8",
